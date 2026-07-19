@@ -1,2 +1,2 @@
 # Python-
-Python tasks and projects completed
+Python tasks completed
